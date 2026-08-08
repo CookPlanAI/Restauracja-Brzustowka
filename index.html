@@ -942,12 +942,12 @@
     window.bubbleHidden = false;
 
     window.flow = [
-      { type:'buttons', msg:'Dzień dobry! 🌸 Witamy w Sytej Karczmie.\n\nJaką uroczystość Państwo planują?', buttons:['💍 Wesele','✝️ Komunia / Chrzciny','🎂 Urodziny / Jubileusz','🍽️ Inny event'], key:'urocz' },
-      { type:'input', msg:'Świetnie! 🎊 Ile osób przewidują Państwo na uroczystości?\n\n(Nasza sala mieści do 100 osób)', key:'goscie', placeholder:'np. 60' },
-      { type:'input', msg:'Jaki termin Państwa interesuje? 📅\n\nProszę podać przybliżoną datę lub rok.', key:'data', placeholder:'np. czerwiec 2026' },
+      { type:'buttons', msg:'Dzień dobry! 🍽️ Witamy w Bistro Brzustówka.\n\nW czym możemy pomóc?', buttons:['🍽️ Rezerwacja stolika','🎂 Urodziny','🎉 Impreza / katering','💬 Inne pytanie'], key:'urocz' },
+      { type:'input', msg:'Świetnie! 👥 Na ile osób ma być stolik?', key:'goscie', placeholder:'np. 4' },
+      { type:'input', msg:'Na kiedy? 📅\n\nProszę podać dzień i godzinę.', key:'data', placeholder:'np. sobota 19:00' },
       { type:'input', msg:'Jak się Państwo nazywają? 😊', key:'imie', placeholder:'Imię i nazwisko' },
-      { type:'input', msg:'Proszę podać numer telefonu — oddzwonimy w ciągu 24 godzin! 📞', key:'tel', placeholder:'np. 600 123 456' },
-      { type:'input', msg:'Proszę podać adres e-mail — wyślemy potwierdzenie zapytania! 📧', key:'email', placeholder:'np. jan@kowalski.pl' }
+      { type:'input', msg:'Proszę podać numer telefonu — potwierdzimy rezerwację! 📞', key:'tel', placeholder:'np. 600 123 456' },
+      { type:'input', msg:'Proszę podać adres e-mail — wyślemy potwierdzenie! 📧', key:'email', placeholder:'np. jan@kowalski.pl' }
     ];
 
     window.openChat = function() {
@@ -1050,7 +1050,7 @@
       showTyping();
       setTimeout(function() {
         removeTyping();
-        addMsg('🌸 <strong>Dziękujemy, ' + userData.imie + '!</strong><br/><br/>Otrzymaliśmy Państwa zapytanie:<br/>📋 <strong>' + userData.urocz + '</strong><br/>👥 Liczba gości: <strong>' + userData.goscie + '</strong><br/>📅 Termin: <strong>' + userData.data + '</strong><br/><br/>Oddzwonimy na numer <strong>' + userData.tel + '</strong> w ciągu 24 godzin.<br/>Potwierdzenie wyślemy na <strong>' + userData.email + '</strong><br/><br/>✦ Do zobaczenia w Bistro Brzustówka! ✦', 'bot');
+        addMsg('🌸 <strong>Dziękujemy, ' + userData.imie + '!</strong><br/><br/>Otrzymaliśmy Państwa zapytanie:<br/>📋 <strong>' + userData.urocz + '</strong><br/>👥 Liczba osób: <strong>' + userData.goscie + '</strong><br/>📅 Termin: <strong>' + userData.data + '</strong><br/><br/>Oddzwonimy na numer <strong>' + userData.tel + '</strong> w ciągu 24 godzin.<br/>Potwierdzenie wyślemy na <strong>' + userData.email + '</strong><br/><br/>✦ Do zobaczenia w Bistro Brzustówka! ✦', 'bot');
         document.getElementById('chat-input').disabled = true;
         document.getElementById('chat-input').placeholder = 'Dziękujemy za zapytanie!';
       }, 1200);
@@ -1110,6 +1110,9 @@
       };
     })(document, "script");
   </script>
+
+</body>
+</html>
 
 </body>
 </html>
